@@ -11,7 +11,7 @@ Keine Eile is an independent app by Sebastiaan Arnold. It is not an official Wie
 - Coverage: Vienna only (Wiener Linien U-Bahn, trams and buses, plus Badner Bahn in journey planning). No S-Bahn or regional trains.
 - Data: live departures and journey planning from Wiener Linien open data (CC BY 4.0); walking times and address search from Apple Maps
 - Account: none. No tracking, no analytics, no advertising, no server of its own
-- Availability: coming soon to the App Store
+- Availability: free on the App Store in Austria: https://apps.apple.com/at/app/keine-eile/id6829682670
 
 ## What it does
 
