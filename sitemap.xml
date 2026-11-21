@@ -2,25 +2,25 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://sebastiaan-arnold.github.io/KeineEile/</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-11-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://sebastiaan-arnold.github.io/KeineEile/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://sebastiaan-arnold.github.io/KeineEile/de/"/>
   </url>
   <url>
     <loc>https://sebastiaan-arnold.github.io/KeineEile/de/</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-11-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://sebastiaan-arnold.github.io/KeineEile/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://sebastiaan-arnold.github.io/KeineEile/de/"/>
   </url>
   <url>
     <loc>https://sebastiaan-arnold.github.io/KeineEile/support.html</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-11-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://sebastiaan-arnold.github.io/KeineEile/support.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://sebastiaan-arnold.github.io/KeineEile/de/support.html"/>
   </url>
   <url>
     <loc>https://sebastiaan-arnold.github.io/KeineEile/de/support.html</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-11-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://sebastiaan-arnold.github.io/KeineEile/support.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://sebastiaan-arnold.github.io/KeineEile/de/support.html"/>
   </url>
@@ -50,26 +50,26 @@
   </url>
   <url>
     <loc>https://sebastiaan-arnold.github.io/KeineEile/about.html</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://sebastiaan-arnold.github.io/KeineEile/about.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://sebastiaan-arnold.github.io/KeineEile/de/ueber.html"/>
   </url>
   <url>
     <loc>https://sebastiaan-arnold.github.io/KeineEile/de/ueber.html</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://sebastiaan-arnold.github.io/KeineEile/about.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://sebastiaan-arnold.github.io/KeineEile/de/ueber.html"/>
   </url>
   <url>
-    <loc>https://sebastiaan-arnold.github.io/KeineEile/guides.html</loc>
-    <lastmod>2026-11-03</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://sebastiaan-arnold.github.io/KeineEile/guides.html"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://sebastiaan-arnold.github.io/KeineEile/de/anleitungen.html"/>
+    <loc>https://sebastiaan-arnold.github.io/KeineEile/versions.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sebastiaan-arnold.github.io/KeineEile/versions.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sebastiaan-arnold.github.io/KeineEile/de/versionen.html"/>
   </url>
   <url>
-    <loc>https://sebastiaan-arnold.github.io/KeineEile/de/anleitungen.html</loc>
-    <lastmod>2026-11-03</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://sebastiaan-arnold.github.io/KeineEile/guides.html"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://sebastiaan-arnold.github.io/KeineEile/de/anleitungen.html"/>
+    <loc>https://sebastiaan-arnold.github.io/KeineEile/de/versionen.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sebastiaan-arnold.github.io/KeineEile/versions.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sebastiaan-arnold.github.io/KeineEile/de/versionen.html"/>
   </url>
 </urlset>

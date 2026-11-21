@@ -10,12 +10,18 @@ The website of **Keine Eile**, an iPhone app for Vienna's public transport. It c
 |---|---|---|
 | Home | [index.html](index.html) | [de/index.html](de/index.html) |
 | About | [about.html](about.html) | [de/ueber.html](de/ueber.html) |
-| Guides and troubleshooting | [guides.html](guides.html) | [de/anleitungen.html](de/anleitungen.html) |
-| Support and FAQ | [support.html](support.html) | [de/support.html](de/support.html) |
+| Version history | [versions.html](versions.html) | [de/versionen.html](de/versionen.html) |
+| Support: guides, troubleshooting, FAQ and contact | [support.html](support.html) | [de/support.html](de/support.html) |
 | Privacy policy | [privacy.html](privacy.html) | [de/datenschutz.html](de/datenschutz.html) |
 | Legal notice | [imprint.html](imprint.html) | [de/impressum.html](de/impressum.html) |
 
 Screenshots for the guides are in `images/guide/` (`en-` and `de-` versions, taken in the iOS simulator).
+
+`guides.html` and `de/anleitungen.html` only forward to the support page (the guides moved there in November 2026), so old links keep working.
+
+The App Store badges in `images/badges/` are Apple's official artwork ("Download on the App Store" / "Laden im App Store"), downloaded from Apple's marketing tools and used unchanged.
+
+**With every app release:** add the version to `versions.html` and `de/versionen.html` (the newest at the top, with the "Current version" label), and update the version on both home pages, `softwareVersion` in their structured data, `llms.txt` and the sitemap date.
 
 Plain HTML and CSS, served by GitHub Pages from the `main` branch. No build step, no cookies, no tracking.
 

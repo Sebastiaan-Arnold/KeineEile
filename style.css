@@ -201,3 +201,41 @@ h3 { font-size: 19px; margin: 0 0 8px; display: flex; align-items: center; gap: 
   .guide .shots { flex-direction: column; }
   .guide .shot { max-width: none; width: 100%; }
 }
+
+/* The official App Store badge (Apple's artwork, unchanged; at least 40 px high) */
+.links { align-items: center; }
+.store { display: inline-block; line-height: 0; border-radius: 9px; }
+.store img { display: block; height: 48px; width: auto; }
+.store:hover img { opacity: .85; }
+.store:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+/* A small rounded label, e.g. "Version 1.0" */
+.pill { display: inline-block; background: var(--card); color: var(--accent); font-size: 13px; font-weight: 700;
+  border-radius: 999px; padding: 2px 10px; margin-right: 6px; vertical-align: 1px; }
+
+/* Front page: the version on the App Store, linking to the version history */
+.current { margin: -4px 0 0; font-size: 15px; }
+.current a { color: var(--muted); text-decoration: none; }
+.current a:hover { color: var(--accent); }
+
+/* Support page: the third column of the contents, and the questions' heading */
+.toc > div:nth-child(3) { border-top-color: var(--accent); grid-column: 1 / -1;
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 20px; padding-top: 12px; padding-bottom: 12px; }
+.toc > div:nth-child(3) b { margin: 0; }
+.toc > div:nth-child(3) a { border-top: none; padding: 0; }
+h2.part#faq::before { background: var(--accent); }
+h2.part, .card { scroll-margin-top: 16px; }
+
+/* Version history */
+.release { background: var(--card); border-radius: 22px; padding: 22px 24px; margin: 28px 0; position: relative; overflow: hidden; }
+.release::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 6px;
+  background: linear-gradient(#e3000f 0 16.7%, #a661a3 16.7% 33.3%, #ed7d00 33.3% 50%, #309e4a 50% 66.7%, #299094 66.7% 83.3%, #9e6930 83.3% 100%); }
+.release-head { display: flex; align-items: center; gap: 16px; margin-bottom: 8px; }
+.release-head h2 { margin: 0; }
+.release-head p { margin: 2px 0 0; color: var(--muted); font-size: 15px; }
+.release-head .pill { background: var(--bg); margin: 0 0 0 6px; }
+.version-number { flex: none; font-size: 34px; font-weight: 800; letter-spacing: -0.5px; line-height: 1;
+  background: var(--bg); border-radius: 16px; padding: 12px 14px; font-variant-numeric: tabular-nums; }
+.checks { list-style: none; padding: 0; margin: 12px 0 0; }
+.checks li { position: relative; padding-left: 28px; margin: 8px 0; }
+.checks li::before { content: "✓"; position: absolute; left: 4px; color: #34c759; font-weight: 800; }
