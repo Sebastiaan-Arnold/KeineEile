@@ -228,8 +228,9 @@ h2.part, .card { scroll-margin-top: 16px; }
 
 /* Version history */
 .release { background: var(--card); border-radius: 22px; padding: 22px 24px; margin: 28px 0; position: relative; overflow: hidden; }
-.release::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 6px;
-  background: linear-gradient(#e3000f 0 16.7%, #a661a3 16.7% 33.3%, #ed7d00 33.3% 50%, #309e4a 50% 66.7%, #299094 66.7% 83.3%, #9e6930 83.3% 100%); }
+/* The bar on the left takes the colour of a U-Bahn line: U1 red for all 1.x versions,
+   then U2 purple (#a661a3) for 2.x, U3 orange (#ed7d00) for 3.x, and so on. */
+.release::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 6px; background: #e3000f; }
 .release-head { display: flex; align-items: center; gap: 16px; margin-bottom: 8px; }
 .release-head h2 { margin: 0; }
 .release-head p { margin: 2px 0 0; color: var(--muted); font-size: 15px; }

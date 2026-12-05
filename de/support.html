@@ -96,7 +96,7 @@
 }
 </script>
 <!-- /seo -->
-<link rel="stylesheet" href="../style.css?v=8">
+<link rel="stylesheet" href="../style.css?v=9">
 </head>
 <body>
 <main>
@@ -122,6 +122,7 @@
       <a href="#favoriten">Einen Favoriten speichern</a>
       <a href="#ziel">Dein Ziel festlegen</a>
       <a href="#verfolgen">Eine Abfahrt verfolgen</a>
+      <a href="#fahrten">Favoriten zu einer Fahrt kombinieren</a>
       <a href="#gehzeit">Gehzeiten anpassen</a>
       <a href="#widgets">Ein Widget hinzufügen</a>
       <a href="#siri">Siri fragen</a>
@@ -151,7 +152,7 @@
       <p>Wenn du die App öffnest, siehst du von oben nach unten:</p>
       <ol class="steps">
         <li><strong>Dein Ziel</strong>: den schnellsten Weg dorthin und wann du losmusst.</li>
-        <li><strong>Favoriten</strong>: die Linien, die du gespeichert hast.</li>
+        <li><strong>Favoriten</strong>: die Linien und Fahrten, die du gespeichert hast.</li>
         <li><strong>In der Nähe</strong>: die Stationen rund um dich, nach Gehzeit sortiert. Tipp auf eine Station, um alle Linien, Störungen und Liftausfälle zu sehen.</li>
       </ol>
       <p>Jede Abfahrt hat einen Status:</p>
@@ -175,7 +176,7 @@
         <li>Entferne den Haken bei Linien, die du nicht nimmst, und tipp auf <strong>Hinzufügen</strong>.</li>
       </ol>
       <p>Der Favorit zeigt dein Ziel und wann du losmusst, auch in deinen Widgets und bei Siri. Du musst nicht wissen, welche Endstation auf der Bim steht: Das erledigt Keine Eile.</p>
-      <p>Du kannst auch eine Station öffnen, auf einer Linie <strong>nach links wischen</strong> und auf den gelben Stern <strong>Favorit</strong> tippen.</p>
+      <p>Du kannst auch eine Station öffnen, auf einer Linie <strong>nach links wischen</strong> und auf den gelben Stern <strong>Favorit</strong> tippen. In den Details einer Linie fügt auch der Stern oben links den Favoriten hinzu oder entfernt ihn.</p>
       <p>Zum Entfernen wischst du auf dem Favoriten nach links und tippst auf <strong>Entfernen</strong>. Für eine eigene Reihenfolge hältst du einen Favoriten gedrückt und ziehst ihn an die gewünschte Stelle. Mit <strong>…</strong> → <strong>Abfahrtszeit</strong> oder <strong>Verkehrsmittel</strong> sortierst du sie wieder.</p>
     </div>
     <div class="shots">
@@ -215,19 +216,34 @@
     <figure class="shot"><img src="../images/guide/de-track.jpg" width="600" height="454" loading="lazy" alt="Nach rechts wischen auf einer Linie zeigt die Knöpfe Zu Fuß und Verfolgen"></figure>
   </section>
 
+  <section class="guide" id="fahrten">
+    <div>
+      <h3>Favoriten zu einer Fahrt kombinieren</h3>
+      <p>Steigst du unterwegs um, zum Beispiel am Karlsplatz von der U1 in die U4? Kombiniere die beiden Favoriten zu einer Fahrt.</p>
+      <ol class="steps">
+        <li>Speichere beide Linien als Favoriten: die erste bis zum Umstieg, die zweite von dort zu deinem Ziel.</li>
+        <li>Halte den ersten Favoriten gedrückt und zieh ihn auf den zweiten. Oder wisch bei ihm nach links, tippe auf <strong>Kombinieren</strong> und wähle die Linie, in die du umsteigst.</li>
+      </ol>
+      <p>Die Fahrt zeigt, wann du zur ersten Linie losmusst, so gewählt, dass du den Umstieg schaffst, wie viel Puffer du beim Umsteigen hast und wann du ankommst. Grün heißt entspannt, Orange heißt knapp.</p>
+      <p>Wisch bei einer Fahrt nach rechts und tippe auf <strong>Karte</strong> für den Fußweg zur nächsten Haltestelle. Um eine Fahrt aufzulösen, wisch nach links und tippe auf <strong>Trennen</strong>. Fahrten erscheinen auch in deinen Widgets und bei Siri.</p>
+      <p>Brauchst du länger zum Umsteigen? Füg Minuten hinzu unter <strong>…</strong> → <strong>Einstellungen</strong> → <strong>Extrazeit</strong> → <strong>Beim Umsteigen</strong>.</p>
+    </div>
+    <figure class="shot"><img src="../images/guide/de-trip.jpg" width="600" height="554" loading="lazy" alt="Eine Fahrt: die U1 zum Karlsplatz, dann die U4 nach Schönbrunn, mit dem Puffer beim Umstieg dazwischen, und „Kombinieren“ bei einem anderen Favoriten"></figure>
+  </section>
+
   <section class="guide" id="gehzeit">
     <div>
       <h3>Gehzeiten anpassen</h3>
       <p>Tipp auf <strong>…</strong> → <strong>Einstellungen</strong> und schau unter <strong>Weg zur Haltestelle</strong>.</p>
       <ul>
         <li><strong>Mein Gehtempo lernen</strong>: Die App schaut sich die Schrittdaten deines iPhones der letzten 7 Tage an und passt die Gehzeiten daran an, wie schnell du wirklich gehst. Deine Schrittdaten bleiben auf deinem iPhone.</li>
-        <li><strong>Extrazeit</strong>: Plan bei jedem Weg einen Puffer ein (<strong>Überall</strong>) oder nur an bestimmten Orten (<strong>Ort hinzufügen</strong>), zum Beispiel die Minuten, die du von deiner Wohnung auf die Straße brauchst.</li>
+        <li><strong>Extrazeit</strong>: Plan einen Puffer für den Weg zur Haltestelle ein (<strong>Fußweg zur Haltestelle</strong>), für jeden Umstieg in einer Fahrt (<strong>Beim Umsteigen</strong>) oder nur an bestimmten Orten (<strong>Ort hinzufügen</strong>), zum Beispiel die Minuten, die du von deiner Wohnung auf die Straße brauchst.</li>
       </ul>
       <p>Der Status jeder Abfahrt passt sich sofort an.</p>
     </div>
     <div class="shots">
       <figure class="shot"><img src="../images/guide/de-settings.jpg" width="599" height="1303" loading="lazy" alt="Einstellungen mit Mein Gehtempo lernen und Extrazeit"></figure>
-      <figure class="shot"><img src="../images/guide/de-extra.jpg" width="600" height="591" loading="lazy" alt="Extrazeit mit Überall und Ort hinzufügen"></figure>
+      <figure class="shot"><img src="../images/guide/de-extra.jpg" width="599" height="745" loading="lazy" alt="Extrazeit mit Fußweg zur Haltestelle, Beim Umsteigen und Ort hinzufügen"></figure>
     </div>
   </section>
 

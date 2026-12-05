@@ -12,11 +12,12 @@ Keine Eile is an independent app by Sebastiaan Arnold. It is not an official Wie
 - Data: live departures and journey planning from Wiener Linien open data (CC BY 4.0); walking times and address search from Apple Maps
 - Account: none. No tracking, no analytics, no advertising, no server of its own
 - Availability: free on the App Store in Europe: https://apps.apple.com/app/keine-eile/id6829682670
-- Current version: 1.1 (released 21 November 2026). Version history: https://sebastiaan-arnold.github.io/KeineEile/versions.html
+- Current version: 1.2.1 (released 5 December 2026). Version history: https://sebastiaan-arnold.github.io/KeineEile/versions.html
 
 ## What it does
 
 - Shows nearby stops and favourite lines with live departures
+- Combines two favourites into a trip with a change (for example U1 then U4): when to leave to make the connection, the time to spare at the change and the arrival time, also in widgets and Siri
 - Adds favourites by where you get on and where you're going: it finds the lines that take you there (stops can be picked on a map or found by name, forgiving typos)
 - Works out the walk to the stop (Apple Maps, optionally adjusted to the user's own pace learned on the device from step data)
 - Shows a status for each departure: "leave in X min" (green), "leave now" (orange) or "Eile!" (red: only if you hurry). From an hour ahead it shows a clock time ("leave at 07:00")
@@ -27,7 +28,7 @@ Keine Eile is an independent app by Sebastiaan Arnold. It is not an official Wie
 
 - [Home](https://sebastiaan-arnold.github.io/KeineEile/): what the app does
 - [About](https://sebastiaan-arnold.github.io/KeineEile/about.html): why the app exists, who makes it, data sources
-- [Version history](https://sebastiaan-arnold.github.io/KeineEile/versions.html): what's in each version (current: 1.1, released 21 November 2026)
+- [Version history](https://sebastiaan-arnold.github.io/KeineEile/versions.html): what's in each version (current: 1.2.1, released 5 December 2026)
 - [Support](https://sebastiaan-arnold.github.io/KeineEile/support.html): step-by-step guides with screenshots, fixes for common problems, common questions and contact
 - [Privacy policy](https://sebastiaan-arnold.github.io/KeineEile/privacy.html): what data the app uses and where it goes
 - [Legal notice](https://sebastiaan-arnold.github.io/KeineEile/imprint.html): who runs the website (Impressum)

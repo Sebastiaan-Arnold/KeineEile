@@ -96,7 +96,7 @@
 }
 </script>
 <!-- /seo -->
-<link rel="stylesheet" href="style.css?v=8">
+<link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
 <main>
@@ -122,6 +122,7 @@
       <a href="#favourites">Save a favourite</a>
       <a href="#destination">Set your destination</a>
       <a href="#track">Follow a departure</a>
+      <a href="#trips">Combine favourites into a trip</a>
       <a href="#walking-time">Make walking times fit you</a>
       <a href="#widgets">Add a widget</a>
       <a href="#siri">Ask Siri</a>
@@ -151,7 +152,7 @@
       <p>Open the app and you see, from top to bottom:</p>
       <ol class="steps">
         <li><strong>Your destination</strong>: the fastest way there and when to leave.</li>
-        <li><strong>Favourites</strong>: the lines you saved.</li>
+        <li><strong>Favourites</strong>: the lines and trips you saved.</li>
         <li><strong>Nearby</strong>: the stations closest to you, sorted by walking time. Tap one to see all its lines, disruptions and lift outages.</li>
       </ol>
       <p>Each departure has a status:</p>
@@ -175,7 +176,7 @@
         <li>Untick any line you don't take, then tap <strong>Add</strong>.</li>
       </ol>
       <p>The favourite shows where you're going and when to leave, also in your widgets and for Siri. You don't need to know which end stop the tram shows: Keine Eile works that out.</p>
-      <p>You can also open a station, <strong>swipe left</strong> on a line and tap the yellow star, <strong>Favourite</strong>.</p>
+      <p>You can also open a station, <strong>swipe left</strong> on a line and tap the yellow star, <strong>Favourite</strong>. In a line's details, the star at the top left adds or removes the favourite too.</p>
       <p>To remove a favourite, swipe left on it and tap <strong>Remove</strong>. To change the order, press and hold a favourite and drag it. Tap <strong>…</strong> → <strong>Departure time</strong> or <strong>Transport type</strong> to sort them again.</p>
     </div>
     <div class="shots">
@@ -215,19 +216,34 @@
     <figure class="shot"><img src="images/guide/en-track.jpg" width="600" height="454" loading="lazy" alt="Swiping right on a line shows the Walk and Track buttons"></figure>
   </section>
 
+  <section class="guide" id="trips">
+    <div>
+      <h3>Combine favourites into a trip</h3>
+      <p>Do you change lines on the way, for example from the U1 to the U4 at Karlsplatz? Combine the two favourites into one trip.</p>
+      <ol class="steps">
+        <li>Save both lines as favourites: the first one to where you change, the second from there to where you're going.</li>
+        <li>Press and hold the first favourite and drag it onto the second. Or swipe left on it, tap <strong>Combine</strong> and pick the line you change to.</li>
+      </ol>
+      <p>The trip shows when to leave for the first line, chosen so you make your change, the time you have to spare at the change, and when you arrive. Green means relaxed, orange means tight.</p>
+      <p>Swipe right on a trip and tap <strong>Map</strong> for walking directions to the stop you need next. To undo a trip, swipe left on it and tap <strong>Split</strong>. Trips also show in your widgets and for Siri.</p>
+      <p>Need more time to change? Add minutes under <strong>…</strong> → <strong>Settings</strong> → <strong>Extra time</strong> → <strong>At changes</strong>.</p>
+    </div>
+    <figure class="shot"><img src="images/guide/en-trip.jpg" width="600" height="554" loading="lazy" alt="A trip: the U1 to Karlsplatz, then the U4 to Schönbrunn, with the time to spare at the change in between, and Combine on another favourite"></figure>
+  </section>
+
   <section class="guide" id="walking-time">
     <div>
       <h3>Make walking times fit you</h3>
       <p>Tap <strong>…</strong> → <strong>Settings</strong> and look under <strong>Getting to the stop</strong>.</p>
       <ul>
         <li><strong>Learn my walking pace</strong>: the app looks at your iPhone's step data from the last 7 days and adjusts the walking times to how fast you really walk. Your step data stays on your iPhone.</li>
-        <li><strong>Extra time</strong>: add a buffer to every walk (<strong>Everywhere</strong>), or only at certain places (<strong>Add a place</strong>), for example the minutes it takes to get down from your flat to the street.</li>
+        <li><strong>Extra time</strong>: add a buffer to the walk to your stop (<strong>Walk to the stop</strong>), to every change in a trip (<strong>At changes</strong>), or only at certain places (<strong>Add a place</strong>), for example the minutes it takes to get down from your flat to the street.</li>
       </ul>
       <p>The status of every departure updates straight away.</p>
     </div>
     <div class="shots">
       <figure class="shot"><img src="images/guide/en-settings.jpg" width="599" height="1303" loading="lazy" alt="Settings with Learn my walking pace and Extra time"></figure>
-      <figure class="shot"><img src="images/guide/en-extra.jpg" width="600" height="591" loading="lazy" alt="Extra time screen with Everywhere and Add a place"></figure>
+      <figure class="shot"><img src="images/guide/en-extra.jpg" width="599" height="745" loading="lazy" alt="Extra time screen with Walk to the stop, At changes and Add a place"></figure>
     </div>
   </section>
 
